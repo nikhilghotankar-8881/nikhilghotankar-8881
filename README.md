@@ -1,7 +1,8 @@
-<h1 align="center">Hi 👋, I'm Nikhil Ghotankar</h1>
-<h3 align="center">AI & Data Science Engineering Student | Full-Stack Python & ML Developer</h3>
+# Hi there, I'm Nikhil Ghotankar! 👋
 
-            Building end-to-end AI/ML prototypes, predictive analytics systems, and scalable web applications.
+---
+
+I'm a 3rd-year B.Tech student in **Artificial Intelligence & Data Science (AI & DS)**, passionate about building end-to-end AI/ML prototypes, predictive analytics systems, and full-stack web applications.
 <p align="center">
   <a href="mailto:nikhilghotankar@gmail.com">
     <img src="https://img.shields.io/badge/Email-nikhilghotankar%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
@@ -16,10 +17,11 @@
 ---
 
 ### 👨‍💻 About Me
-- 🎓 3rd-year **Artificial Intelligence & Data Science (AI & DS)** engineering undergraduate.
+- 🔭 Currently exploring: **Advanced AI/ML Algorithms, Scalable System Architectures, and Cloud Services.**
 - 🚀 Focused on bridging **Machine Learning models** with clean, production-style **Full-Stack Web Apps** (FastAPI, Flask, SQLite, Tailwind/Bootstrap).
 - 🏆 Active hackathon builder — translating complex domain problems into working prototypes, system architectures, and data-driven dashboards.
 - 🌱 **Learning & Growing**: Exploring advanced AI/ML algorithms, scalable system architectures, and cloud services.
+- 🚀 Interested in: **Hackathons, Full-Stack AI Systems, and Open Source.**
 ---
 
 ### 🛠 Tech Stack
@@ -49,30 +51,6 @@
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
 ![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&logo=chartdotjs&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
----
-
-### 📌 Featured Projects
-
-#### 🌿 [CarbonOS](https://github.com/nikhilghotankar-8881/CarbonOS) — *Sustainability & Carbon Footprint Monitoring Platform*
-- **What it does:** Full-stack sustainability platform designed to track, analyze, and monitor carbon footprints with interactive dashboards and actionable environmental insights.
-- **Tech Stack:** Python, FastAPI, React, SQLite.
-
-#### ⚽ [SportsHub](https://github.com/nikhilghotankar-8881/SportsHub) — *Full-Stack Sports Equipment E-Commerce Platform*
-- **What it does:** End-to-end e-commerce platform featuring user authentication, a relational product catalog, shopping cart management, and order checkout flow.
-- **Tech Stack:** Python, Flask, SQLAlchemy, SQLite, Jinja2, Bootstrap.
-
-#### 🧩 [SolveDock](https://github.com/nikhilghotankar-8881/SolveDock) — *Developer Knowledge & Snippet Extension for VS Code*
-- **What it does:** Lightweight VS Code extension that lets developers search, save, organize, and reuse technical solutions directly inside their editor without breaking workflow.
-- **Tech Stack:** TypeScript, VS Code API, Node.js, Vitest.
-
-#### 📊 [Git Analyzer](https://github.com/nikhilghotankar-8881/Git-Analyzer) — *Repository Commit & Codebase Analytics Tool*
-- **What it does:** Developer analytics tool that inspects Git repositories to surface commit patterns, contributor insights, and codebase health metrics.
-- **Tech Stack:** Python, FastAPI, Git.
-
-#### 🌤️ [Weather App](https://github.com/nikhilghotankar-8881/Weather-App) — *Real-Time Weather Dashboard*
-- **What it does:** Responsive web application delivering live weather conditions, temperature updates, and location-based forecasts powered by the OpenWeather API.
-- **Tech Stack:** Python, Flask, OpenWeather API, HTML5, CSS3.
 
 ---
 
