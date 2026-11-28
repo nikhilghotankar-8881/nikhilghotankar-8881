@@ -12,62 +12,68 @@
     <img src="https://img.shields.io/badge/Portfolio-Visit%20Portfolio-181717?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio" />
   </a>
 </p>
-
 ---
 
-## 🙋‍♂️ About Me
-
-- 🎓 **Engineering Student**: Specializing in Artificial Intelligence & Data Science.
-- 💻 **Full-Stack Developer**: Passionate about building robust web applications, developer tooling, and intelligent software.
+### 👨‍💻 About Me
+- 🎓 3rd-year **Artificial Intelligence & Data Science (AI & DS)** engineering undergraduate.
+- 🚀 Focused on bridging **Machine Learning models** with clean, production-style **Full-Stack Web Apps** (FastAPI, Flask, SQLite, Tailwind/Bootstrap).
+- 🏆 Active hackathon builder — translating complex domain problems into working prototypes, system architectures, and data-driven dashboards.
 - 🌱 **Learning & Growing**: Exploring advanced AI/ML algorithms, scalable system architectures, and cloud services.
-- 📬 **Contact Me**: Feel free to reach out via [LinkedIn](https://www.linkedin.com/in/nikhil-ghotankar-84728932b) or [Email](mailto:nikhilghotankar@gmail.com).
+---
+
+### 🛠 Tech Stack
+
+**Languages**
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+
+**AI / ML & Data Science**
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+
+**Backend & Databases**
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+
+**Frontend & Tools**
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
+![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&logo=chartdotjs&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 ---
 
-## 🛠️ Tech Stack
+### 📌 Featured Projects
 
-### Languages & Core
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+#### ⚡ [BOLTFLOW](https://github.com/nikhilghotankar-8881) — *Predictive Workflow Intelligence & Process Optimization*
+- **What it does:** AI/ML-powered workflow monitoring system that predicts SLA breach risks and surfaces process bottlenecks before delays occur.
+- **Tech Stack:** Python, Flask, scikit-learn, Pandas, NumPy, SQLite, Bootstrap, JavaScript.
 
-### Frameworks & Backend
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+#### 🌱 [EcoTrack AI](https://github.com/nikhilghotankar-8881) — *E-Commerce & Personal Carbon Footprint Estimator*
+- **What it does:** Estimates product and personal carbon footprints using semantic embeddings (`all-MiniLM-L6-v2`) and live product data via the Open Food Facts API, visualized with interactive dashboards.
+- **Tech Stack:** Python, FastAPI, SQLite, Tailwind CSS, Chart.js, Sentence-Transformers.
 
-### Databases & Tools
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)
+#### 🏆 [SportsHub](https://github.com/nikhilghotankar-8881/SportsHub) — *Full-Stack Sports Equipment E-Commerce Platform*
+- **What it does:** End-to-end e-commerce platform featuring user authentication, relational product catalog, and shopping cart checkout flow.
+- **Tech Stack:** Python, Flask, SQLAlchemy, SQLite, Jinja2, Bootstrap.
 
 ---
 
-## 🚀 Featured Projects
+### 📈 GitHub Activity & Stats
 
-| Project | Description | Tech Stack |
-| :--- | :--- | :--- |
-| 🌿 **[CarbonOS](https://github.com/nikhilghotankar-8881/CarbonOS)** | Sustainability and carbon footprint monitoring operating platform. | Python, FastAPI, React |
-| ⚽ **[SportsHub](https://github.com/nikhilghotankar-8881/SportsHub)** | Full-stack sports equipment e-commerce website with user authentication and order management. | Python, Flask, SQLAlchemy, SQLite, Bootstrap |
-| 🧩 **[SolveDock](https://github.com/nikhilghotankar-8881/SolveDock)** | VS Code extension to search, save, and reuse technical solutions directly inside VS Code. | TypeScript, VS Code API, Node.js, Vitest |
-| 📊 **[Git Analyzer](https://github.com/nikhilghotankar-8881/Git-Analyzer)** | Analytics tool for inspecting repository commit patterns, developer insights, and codebase metrics. | Python, Git, FastAPI |
-| 🌤️ **[Weather App](https://github.com/nikhilghotankar-8881/Weather-App)** | Real-time weather dashboard featuring location updates and OpenWeather API integration. | Python, Flask, OpenWeather API, HTML, CSS |
+<div align="center">
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=nikhilghotankar-8881&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nikhilghotankar-8881&layout=compact&theme=tokyonight&hide_border=true" />
+</div>
 
----
-
-## 📈 GitHub Activity & Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=nikhilghotankar-8881&show_icons=true&theme=radial" alt="Nikhil's GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nikhilghotankar-8881&layout=compact&theme=radial" alt="Top Languages" width="48%" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=nikhilghotankar-8881&theme=radial" alt="GitHub Streak" />
-</p>
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=nikhilghotankar-8881&theme=tokyonight&hide_border=true" />
+</div>
