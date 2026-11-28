@@ -1,6 +1,7 @@
 <h1 align="center">Hi 👋, I'm Nikhil Ghotankar</h1>
-<h3 align="center">AI & Data Science Engineering Student | Full-Stack Developer</h3>
+<h3 align="center">AI & Data Science Engineering Student | Full-Stack Python & ML Developer</h3>
 
+Building end-to-end AI/ML prototypes, predictive analytics systems, and scalable web applications.
 <p align="center">
   <a href="mailto:nikhilghotankar@gmail.com">
     <img src="https://img.shields.io/badge/Email-nikhilghotankar%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
@@ -53,17 +54,25 @@
 
 ### 📌 Featured Projects
 
-#### ⚡ [BOLTFLOW](https://github.com/nikhilghotankar-8881) — *Predictive Workflow Intelligence & Process Optimization*
-- **What it does:** AI/ML-powered workflow monitoring system that predicts SLA breach risks and surfaces process bottlenecks before delays occur.
-- **Tech Stack:** Python, Flask, scikit-learn, Pandas, NumPy, SQLite, Bootstrap, JavaScript.
+#### 🌿 [CarbonOS](https://github.com/nikhilghotankar-8881/CarbonOS) — *Sustainability & Carbon Footprint Monitoring Platform*
+- **What it does:** Full-stack sustainability platform designed to track, analyze, and monitor carbon footprints with interactive dashboards and actionable environmental insights.
+- **Tech Stack:** Python, FastAPI, React, SQLite.
 
-#### 🌱 [EcoTrack AI](https://github.com/nikhilghotankar-8881) — *E-Commerce & Personal Carbon Footprint Estimator*
-- **What it does:** Estimates product and personal carbon footprints using semantic embeddings (`all-MiniLM-L6-v2`) and live product data via the Open Food Facts API, visualized with interactive dashboards.
-- **Tech Stack:** Python, FastAPI, SQLite, Tailwind CSS, Chart.js, Sentence-Transformers.
-
-#### 🏆 [SportsHub](https://github.com/nikhilghotankar-8881/SportsHub) — *Full-Stack Sports Equipment E-Commerce Platform*
-- **What it does:** End-to-end e-commerce platform featuring user authentication, relational product catalog, and shopping cart checkout flow.
+#### ⚽ [SportsHub](https://github.com/nikhilghotankar-8881/SportsHub) — *Full-Stack Sports Equipment E-Commerce Platform*
+- **What it does:** End-to-end e-commerce platform featuring user authentication, a relational product catalog, shopping cart management, and order checkout flow.
 - **Tech Stack:** Python, Flask, SQLAlchemy, SQLite, Jinja2, Bootstrap.
+
+#### 🧩 [SolveDock](https://github.com/nikhilghotankar-8881/SolveDock) — *Developer Knowledge & Snippet Extension for VS Code*
+- **What it does:** Lightweight VS Code extension that lets developers search, save, organize, and reuse technical solutions directly inside their editor without breaking workflow.
+- **Tech Stack:** TypeScript, VS Code API, Node.js, Vitest.
+
+#### 📊 [Git Analyzer](https://github.com/nikhilghotankar-8881/Git-Analyzer) — *Repository Commit & Codebase Analytics Tool*
+- **What it does:** Developer analytics tool that inspects Git repositories to surface commit patterns, contributor insights, and codebase health metrics.
+- **Tech Stack:** Python, FastAPI, Git.
+
+#### 🌤️ [Weather App](https://github.com/nikhilghotankar-8881/Weather-App) — *Real-Time Weather Dashboard*
+- **What it does:** Responsive web application delivering live weather conditions, temperature updates, and location-based forecasts powered by the OpenWeather API.
+- **Tech Stack:** Python, Flask, OpenWeather API, HTML5, CSS3.
 
 ---
 
