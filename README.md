@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Nikhil Ghotankar</h1>
 <h3 align="center">AI & Data Science Engineering Student | Full-Stack Python & ML Developer</h3>
 
-Building end-to-end AI/ML prototypes, predictive analytics systems, and scalable web applications.
+            Building end-to-end AI/ML prototypes, predictive analytics systems, and scalable web applications.
 <p align="center">
   <a href="mailto:nikhilghotankar@gmail.com">
     <img src="https://img.shields.io/badge/Email-nikhilghotankar%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
